@@ -5,16 +5,16 @@
 
 ---
 
-✨ Features
+## ✨ Features
 
-Customer-Facing Features
+### Customer-Facing Features
 - **Service Discovery**: Browse available pet care services with descriptions and pricing
 - **Booking System**: Create bookings for pets with selected services, dates, and times
 - **Customer Authentication**: Secure login/logout with session management
 - **Customer Portal**: View booking history and manage registered pets
 - **Feedback System**: Submit and view public feedback/rating for services
 
-Admin Features
+### Admin Features
 - **Admin Dashboard**: Full control panel for managing customers, pets, services, and bookings
 - **User Authentication**: Secure admin login with password protection
 - **Profile Management**: Update admin username and email
@@ -23,18 +23,18 @@ Admin Features
 - **Data Export**: Export full database to Excel format for analysis
 - **Service Management**: Add and manage available pet care services
 
-Technical Features
+### Technical Features
 - **Responsive Design**: Mobile-first interface working across all devices
 - **RESTful API**: Well-structured endpoints for all operations
 - **Rate Limiting**: Protection against API abuse
 - **Security Headers**: Helmet.js for enhanced security
-- **CORS Configuration**: Cross-origin support for hybrid Netlify + Render deployment
+- **CORS Configuration**: Cross-origin support for hybrid Vercel + Render deployment
 - **Session Management**: Express sessions with MemoryStore (local) or PostgreSQL/MySQL options
 - **Email Notifications**: Booking confirmations and status updates sent via Nodemailer
 - **Data Validation**: Express-validator for input sanitization
 
 ---
-🛠️ Technologies
+## 🛠️ Technologies
 
 | Category | Technologies |
 |----------|------------|
@@ -51,7 +51,7 @@ Technical Features
 | **Deployment** |Vercel, Render|
 
 ---
-🚀 Setup & Installation
+## 🚀 Setup & Installation
 
 Prerequisites
 - Node.js (v14 or higher)
@@ -97,7 +97,7 @@ npm run dev
 The server will start at `http://localhost:3000`
 
 ---
-📖 API Endpoints
+## 📖 API Endpoints
 
 Health & Status
 - `GET /api/health` - API health check
@@ -167,7 +167,7 @@ Docker (if applicable)
 N/A - Deploy directly to Railway, Vercel, or Netlify.
 
 ---
-🌐 Deployment
+### 🌐 Deployment
 
 PawCare uses a separate frontend and backend deployment architecture.
 
@@ -193,38 +193,81 @@ Sample Data
 - **Default Admin**: `admin` / `PawCareAdmin2025!`
 
 ---
-🤖 AI Development Experience with CodeZero
+## 🤖 AI Development Experience with CodeZero
 
-During the development of PawCare, CodeZero was instrumental in accelerating development and ensuring code quality. Here are 5 specific tasks where CodeZero was used effectively:
+During the development of PawCare, CodeZero assisted in accelerating development, improving code quality, designing application architecture, and implementing full-stack functionality.
+The following are five key areas where AI-assisted development contributed to the project:
 
-1. **Database Architecture Design**
-CodeZero helped design the JSON database schema in `database-json.js`, ensuring proper data modeling for customers, pets, services, bookings, users, and feedback. The agent assisted in creating CRUD operations that maintain data integrity and provide seamless read/write operations.
+### 1. Database Architecture and Management
 
-2. **API Route Implementation**
-CodeZero implemented the complete RESTful API in `server.js`, including:
-- Authentication routes with rate limiting
-- Customer and admin management endpoints
-- Booking creation and status update functionality
-- Feedback submission and retrieval systems
-- Excel export functionality for database export
+CodeZero assisted in designing the relational database architecture using SQLite 3 and `better-sqlite3`.
 
-3. **Frontend Integration**
-CodeZero connected the frontend (`public/`) with the backend API, ensuring:
-- CORS configuration for hybrid Netlify + Render deployment
-- Static file serving with proper MIME types for mobile compatibility
-- Responsive design integration across all HTML pages
-- JavaScript fetch interactions with the API
+Key contributions included:
+- Designing database tables for users, pets, services, appointments, and feedback.
+- Defining primary keys, foreign keys, and table relationships.
+- Implementing database initialization and connection management.
+- Developing CRUD operations for database records.
+- Maintaining data integrity through database constraints and validation.
+- Improving database query organization and error handling.
 
-4. **Security Hardening**
-CodeZero enhanced application security by:
-- Configuring Helmet.js with appropriate CSP settings
-- Implementing rate limiting on authentication and booking endpoints
-- Adding password validation with complexity requirements
-- Setting up secure session management with multiple store options (MemoryStore, PostgreSQL, MySQL)
+### 2. RESTful API Development
 
-5. **Deployment Configuration**
-CodeZero set up deployment configurations for multiple platforms:
-- `Procfile` for Railway/Heroku deployment
-- `vercel.json` for Vercel deployment with API route rewrites
-- `railway.json` for Railway Nixpacks configuration
-- CORS configuration supporting cross-domain cookies
+CodeZero assisted in developing the backend API using Node.js and Express.js.
+
+Key contributions included:
+- Implementing RESTful API routes and controllers.
+- Developing user registration and login endpoints.
+- Implementing JWT-based authentication.
+- Creating customer and administrator management endpoints.
+- Developing pet profile management APIs.
+- Implementing service management and appointment booking functionality.
+- Creating appointment status update and cancellation endpoints.
+- Adding request validation and centralized error handling.
+
+### 3. Frontend and Backend Integration
+
+CodeZero assisted in connecting the React.js frontend with the Express.js backend.
+
+Key contributions included:
+- Integrating frontend components with backend REST APIs.
+- Implementing API requests using Axios.
+- Managing authentication tokens and user sessions.
+- Connecting customer and administrator dashboards with database-backed APIs.
+- Implementing loading states, error messages, and form validation.
+- Configuring CORS for cross-origin communication between Vercel and Render.
+- Improving responsive layouts across desktop, tablet, and mobile devices.
+
+### 4. Security and Application Hardening
+
+CodeZero assisted in strengthening application security and implementing appropriate backend protections.
+
+Key contributions included:
+- Implementing password hashing using bcrypt.
+- Configuring JWT-based authentication and authorization.
+- Implementing role-based access control for customers and administrators.
+- Protecting private API endpoints using authentication middleware.
+- Adding input validation and sanitization.
+- Configuring Helmet.js security headers.
+- Implementing rate limiting for sensitive authentication endpoints.
+- Managing sensitive credentials through environment variables.
+- Configuring secure CORS policies.
+
+### 5. Testing, Debugging, and Deployment
+
+CodeZero assisted in testing application workflows, identifying bugs, and preparing deployment configurations.
+
+Key contributions included:
+- Debugging frontend and backend integration issues.
+- Testing REST API endpoints using Postman.
+- Validating SQLite database operations.
+- Testing authentication and authorization workflows.
+- Identifying and fixing application errors.
+- Preparing Vercel configuration for frontend deployment.
+- Preparing Render configuration for backend deployment.
+- Configuring production environment variables.
+- Setting up persistent disk storage for SQLite database files on Render.
+- Preparing project documentation and deployment instructions.
+
+### AI-Assisted Development Approach
+
+CodeZero was used as a development assistant to improve productivity, troubleshoot implementation issues, and support code organization. Generated code and suggestions were reviewed and tested as part of the development process.
