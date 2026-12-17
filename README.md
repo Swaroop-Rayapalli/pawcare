@@ -1,5 +1,5 @@
 # PawCare - Premium Pet Care Booking Platform
-📖 Overview
+📖 Description
 
 **PawCare** is a full-stack pet care booking platform that streamlines the process of scheduling pet services, managing customer data, and tracking bookings. The application features a responsive frontend, a secure backend API, and a JSON-based database system for reliable data persistence.
 
@@ -47,8 +47,8 @@ Technical Features
 | **Security** | Helmet.js, rate limiting, CORS |
 | **Email** | Nodemailer |
 | **Data Export** | exceljs for Excel generation |
-| **Charts/Visualization** | Chart.js (imported, ready for use) |
-| **Deployment** | Railway, Vercel, Netlify |
+| **Charts/Visualization** | Chart.js|
+| **Deployment** |Vercel, Render|
 
 ---
 🚀 Setup & Installation
@@ -74,7 +74,6 @@ Create a `.env` file in the root directory:
 PORT=3000
 ADMIN_EMAIL=admin@pawcare.com
 ADMIN_PASSWORD=PawCareAdmin2025!
-SESSION_SECRET=pawcare-secret-key-change-this
 ```
 
 4. Initialize the Database
@@ -170,27 +169,24 @@ N/A - Deploy directly to Railway, Vercel, or Netlify.
 ---
 🌐 Deployment
 
-Railway
-The project includes `railway.json` for easy Railway deployment. Uses Nixpacks builder.
+PawCare uses a separate frontend and backend deployment architecture.
 
-Vercel
-Configure with `vercel.json`. API routes are rewrote to `/api/index.js`.
-Frontend is deployed to Vercel; the backend runs as a server‑rendered Express.js API.
+Frontend – Vercel
 
-Netlify
-Deploy the `public/` folder for the frontend and connect the backend as a separate service.
+Deploy the React application through GitHub integration.
+Configure the production API URL using environment variables.
+Configure vercel.json for React Router navigation.
+Enable automatic deployments.
 
----
-📸 Screenshots & Demonstration
+Backend – Render
 
-Homepage
-![PawCare Homepage](public/index.html) - Modern, responsive homepage with service showcase
+Deploy the Node.js and Express.js application as a Web Service.
+Configure the build command: npm install.
+Configure the start command: npm start.
+Set environment variables through Render.
+Configure CORS for the Vercel frontend.
+Attach a persistent disk for SQLite database storage.
 
-Admin Dashboard
-![PawCare Admin](public/admin.html) - Complete management interface for administrators
-
-Booking Interface
-![PawCare Booking](public/customer-login.html) - User-friendly booking form with service selection
 
 Sample Data
 - **6 Default Services**: Pet Sitting ($45/60min), Dog Walking ($25/30min), Pet Boarding ($75/1440min), Grooming ($60/90min), Vet Visits ($35/120min), Training Support ($50/60min)
@@ -232,23 +228,3 @@ CodeZero set up deployment configurations for multiple platforms:
 - `vercel.json` for Vercel deployment with API route rewrites
 - `railway.json` for Railway Nixpacks configuration
 - CORS configuration supporting cross-domain cookies
-
----
-👤 Author
-
-Developed with ❤️ using CodeZero AI assistance.
-
-**Connect & Discuss**:
-- Feel free to explore the codebase, contribute, or ask questions about the implementation.
-- This project demonstrates modern full-stack development practices with a focus on maintainability, security, and scalability.
-
----
-🔧 Future Enhancements
-
-- **Database Migration**: Replace JSON database with PostgreSQL for production scaling
-- **Payment Integration**: Stripe/PayPal integration for service payments
-- **Notification System**: SMS notifications via Twilio
-- **Advanced Booking**: Calendar integration and availability checking
-- **User Accounts**: Customer registration and profile management
-- **Mobile App**: React Native or Flutter mobile application
-- **Analytics**: Dashboard with booking trends and revenue charts
